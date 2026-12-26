@@ -1,16 +1,15 @@
-## Hi there 👋
+![星夜海岸，灯塔的光束掠过海面](./coast.svg)
 
-<!--
-**2yyfzyjtjb-arch/2yyfzyjtjb-arch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+我给每天用的 AI 工具写插件，也给一只骑自行车的鹈鹕写了整片海。
 
-Here are some ideas to get you started:
+### 最近在折腾什么
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**本地 AI**　给对话记录做全文索引。记得上次聊过的几个词，就能找回当时的上下文。
+
+**桌面界面**　给常用工具换主题。小到输入框里的光标，大到模型选择器的布局，都想自己调一调。
+
+**交互动画**　用 SVG 画海岸，用 JavaScript 让远山和路面以不同的速度掠过。打开声音，点一下鹈鹕就能听见车铃。
+
+---
+
+`JavaScript`　`Python`　`SQLite`　`SVG`　`Canvas`
